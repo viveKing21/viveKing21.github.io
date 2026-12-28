@@ -90,6 +90,22 @@ details a:after{content:"↗";margin-left:auto}
 .split p+p,dd+dt{margin-top:24px}
 dt{font-size:21px;font-weight:700;letter-spacing:-.04em;margin-bottom:4px}
 footer{background:var(--ink);color:var(--paper)}
+.awards{border-top:1px solid var(--line)}
+.honors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 4%;margin-top:48px}
+.honors article h3{font-size:clamp(25px,2.3vw,32px);line-height:1.17}
+.credential{background:#efeee9;border-radius:18px;display:flex;align-items:center;gap:6%;padding:6%}
+.credential img{width:32%;height:auto;box-shadow:0 4px 12px #16161516;transition:transform .2s}
+.credential:hover img{transform:translateY(-3px)}
+.credential:hover .text-link{color:#a23918}
+.credential .label{font-size:11px;letter-spacing:.085em}
+.credential h3{font-size:clamp(20px,1.65vw,25px);letter-spacing:-.04em;line-height:1.15;margin:8px 0 5px}
+.credential p,.credential .text-link{font-size:15px}
+.credential .text-link{margin-top:12px}
+@media(min-width:761px) and (max-width:1040px){
+  .credential{flex-direction:column;align-items:flex-start;gap:22px}
+  .credential img{width:48%}
+  .bar nav{gap:20px;left:46%}
+}
 footer .block{padding-bottom:32px}
 footer .block p{color:#c6c5bf;margin:24px 0}
 .email{display:inline-block;font-size:clamp(19px,3vw,40px);letter-spacing:-.05em;border-bottom:2px solid var(--accent)}
@@ -129,6 +145,10 @@ footer .block p{color:#c6c5bf;margin:24px 0}
   .logos img{height:29px}
   .block{padding:58px 0}
   .grid,.split{grid-template-columns:1fr;gap:32px}
+  .honors{grid-template-columns:1fr;gap:28px;margin-top:32px}
+  .awards h2{font-size:clamp(32px,9vw,42px)}
+  .credential{gap:5%;padding:5%}
+  .credential p{font-size:14px}
   .grid{margin:30px 0 45px;gap:45px}
   .visual{margin-bottom:20px}
   .block p,dd{font-size:16px}
