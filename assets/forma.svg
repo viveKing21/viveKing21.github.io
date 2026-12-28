@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 240">
+  <defs>
+    <linearGradient id="clay"><stop stop-color="#af4525"/><stop offset=".32" stop-color="#fb9c65"/><stop offset=".72" stop-color="#d7613a"/><stop offset="1" stop-color="#762e1c"/></linearGradient>
+    <linearGradient id="stone"><stop stop-color="#68625a"/><stop offset=".32" stop-color="#353333"/><stop offset="1" stop-color="#1c1816"/></linearGradient>
+    <filter id="texture"><feTurbulence baseFrequency=".84" numOctaves="3" stitchTiles="stitch"/></filter>
+  </defs>
+  <ellipse cx="89" cy="207" rx="90" ry="7" fill="#5f3a2e" opacity=".18"/>
+  <path fill="url(#clay)" d="M57 14h46v37c0 26 45 37 45 86q0 42-26 68H39q-25-26-25-68c0-49 43-60 43-86Z"/>
+  <ellipse cx="80" cy="14" rx="23" ry="3" fill="#873615"/>
+  <path fill="url(#stone)" d="M96 101h57v23c0 8 23 22 23 46q0 26-12 40H87q-14-14-14-40c0-24 23-38 23-46Z"/>
+  <ellipse cx="124.5" cy="101" rx="28.5" ry="4" fill="#191615"/>
+  <path filter="url(#texture)" opacity=".15" d="M0 0h180v240H0Z"/>
+</svg>
